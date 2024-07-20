@@ -1,9 +1,9 @@
 ### MT Data pipeline 
 ## Overview 
 
-![MT data pipeline](https://github.com/user-attachments/assets/094ad2d4-a7ee-4cff-9fb9-dd70e4584e14)
+![MT data pipeline ](https://github.com/user-attachments/assets/094ad2d4-a7ee-4cff-9fb9-dd70e4584e14)
 
-The machine translation process involves several stages to ensure high-quality, aligned data for training models. Here’s an outline of the process:
+The Machine Translation Data generation process involves several stages to ensure high-quality, aligned data for training models. Here’s an outline of the process:
 
 1. **Selection of Translated Books:**
    - The process begins with selecting books that have already been translated between English and Tibetan.
