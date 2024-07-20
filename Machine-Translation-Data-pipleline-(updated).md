@@ -1,5 +1,66 @@
 ### MT-aligner wiki!
+
 ![MT data pipeline](https://github.com/user-attachments/assets/094ad2d4-a7ee-4cff-9fb9-dd70e4584e14)
+
+# Book Selection and Preparation for Translation Catalog
+
+## Book Selection Process
+
+### Criteria for Selection
+
+1. **Translated from Chinese:** Focus on books translated from Chinese to Tibetan, which also have English versions. Examples include:
+   - *Sleeping Beauty*
+   - Novels and fairy tales
+   - *100k Nights*
+
+2. **Existing Collections:** Utilize existing collections from various publishers and organizations such as:
+   - Shampala
+   - Snow Lion
+   - LTWA (Library of Tibetan Works and Archives)
+
+3. **Domain Expertise:** Leverage knowledge from domain experts who have insights into translated books and their availability.
+
+4. **Cataloging and Filtering:** Books are filtered from publishers' catalogs and manually checked to ensure they are translated from English to Tibetan or vice versa.
+
+5. **Catalog Creation:** Create two separate catalogs for English-to-Tibetan (853 books) and Tibetan-to-English (1609 books) translations.
+
+### Finding Books
+
+1. **Catalogs:** Utilize existing catalogs of translated books.
+2. **Digital Copies:** Locate relevant soft copies. If not available:
+   - Purchase eBooks
+   - Scan hard copies and use OCR (Optical Character Recognition)
+3. **Source Identification:** Identify source books for accurate translation tracking.
+
+## Data Preparation (EN and BO)
+
+1. **Content Cleaning:**
+   - Remove non-essential sections such as:
+     - Index
+     - Acknowledgments
+     - Publisher’s notes
+     - Translator’s notes
+     - Appendices
+   - Retain only the main content of the book.
+   - Output: Cleaned text files of the book.
+
+2. **Quality Control:**
+   - Manual verification to compare and remove extra content, such as author’s notes in brackets.
+   - Reintegrate any translation that might have been inadvertently deleted during data preparation.
+   - Perform post-OCR correction on both English and Tibetan data.
+
+### Verification Statistics
+
+- **English-to-Tibetan:** 452 books manually verified and quality controlled
+- **Tibetan-to-English:** 607 books manually verified and quality controlled
+
+## Additional Information
+
+1. **Sources of Books:**
+   - Provided by translators
+   - Collaborators such as 84000, Tibetan Translation & Research Institute
+   - Shereg DoE (Department of Education)
+   - Scraped from web sources
 
 
 ![Server](https://github.com/OpenPecha/Requests/assets/72848416/6232ffc5-1a1e-48cf-91c4-20ea16a0e90b)
