@@ -3,6 +3,30 @@
 
 ![MT data pipeline](https://github.com/user-attachments/assets/094ad2d4-a7ee-4cff-9fb9-dd70e4584e14)
 
+The machine translation process involves several stages to ensure high-quality, aligned data for training models. Here’s an outline of the process:
+
+1. **Selection of Translated Books:**
+   - The process begins with selecting books that have already been translated between English and Tibetan.
+
+2. **Pre-Processing:**
+   - A group of annotators pre-processes the selected books. This involves cleaning the text and preparing it for alignment.
+
+3. **Review of Alignment:**
+   - The pre-processed books are then reviewed to determine if they are properly aligned. This step ensures that the content in both languages matches accurately.
+
+4. **Machine Alignment:**
+   - The books are aligned using an alignment tool. This machine alignment step is crucial for creating parallel texts in both languages.
+
+5. **Post-Correction by Annotators:**
+   - After machine alignment, a group of annotators post-corrects the aligned English and Tibetan files. This step involves fine-tuning the alignment and correcting any discrepancies.
+
+6. **Final Review:**
+   - The post-corrected files undergo a final review by an expert to ensure the highest quality and accuracy. This data is then designated as gold standard data.
+
+7. **Training the Model:**
+   - All data, including gold standard and machine-aligned data, is used for training the translation model. This comprehensive dataset helps improve the model’s performance and accuracy.
+
+This structured approach ensures that the translation model is trained on the most accurate and high-quality data, leading to better translation results.
 
 
 # Book Selection and Preparation for Translation Catalog
