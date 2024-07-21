@@ -86,9 +86,12 @@ This structured approach ensures that the translation model is trained on the mo
 
 1. **Sources of Books:**
    - Provided by translators
+
+
    - Collaborators such as 84000, Tibetan Translation & Research Institute
    - Shereg DoE (Department of Education)
    - Scraped from web sources
-
-
+## Aligner 
+An aligner is a tool or system used in natural language processing (NLP) to match or align corresponding segments of text in different languages. Its primary purpose is to create parallel texts, where each segment in one language corresponds accurately to a segment in another language
+![Untitled-2023-12-28-1406](https://github.com/user-attachments/assets/013d1fae-c78f-418c-a325-43edb62e6129)
 ![Server](https://github.com/OpenPecha/Requests/assets/72848416/6232ffc5-1a1e-48cf-91c4-20ea16a0e90b)
