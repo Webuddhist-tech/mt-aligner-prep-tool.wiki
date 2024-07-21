@@ -1,4 +1,3 @@
-### MT Data pipeline 
 ## Overview 
 
 ![MT data pipeline ](https://github.com/user-attachments/assets/094ad2d4-a7ee-4cff-9fb9-dd70e4584e14)
