@@ -95,8 +95,6 @@ This structured approach ensures that the translation model is trained on the mo
 An aligner is a tool or system used in natural language processing (NLP) to match or align corresponding segments of text in different languages. Its primary purpose is to create parallel texts, where each segment in one language corresponds accurately to a segment in another language
 ![Untitled-2023-12-28-1406](https://github.com/user-attachments/assets/013d1fae-c78f-418c-a325-43edb62e6129)
 
-## Alignment Process Overview
-
 1. **Preprocessing Server:**
    - **Retrieve Source Files:** The preprocessing server retrieves cleaned Tibetan (BO) and English (EN) source files from GitHub repositories based on a unique identifier (UID) formatted as BO{id} or EN{id}.
    - **Sentence Segmentation:** Uses language-specific sentence segmentation tools to break the text into sentences.
