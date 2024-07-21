@@ -94,4 +94,63 @@ This structured approach ensures that the translation model is trained on the mo
 ## Aligner 
 An aligner is a tool or system used in natural language processing (NLP) to match or align corresponding segments of text in different languages. Its primary purpose is to create parallel texts, where each segment in one language corresponds accurately to a segment in another language
 ![Untitled-2023-12-28-1406](https://github.com/user-attachments/assets/013d1fae-c78f-418c-a325-43edb62e6129)
-![Server](https://github.com/OpenPecha/Requests/assets/72848416/6232ffc5-1a1e-48cf-91c4-20ea16a0e90b)
+
+## Alignment Process Overview
+
+1. **Preprocessing Server:**
+   - **Retrieve Source Files:** The preprocessing server retrieves cleaned Tibetan (BO) and English (EN) source files from GitHub repositories based on a unique identifier (UID) formatted as BO{id} or EN{id}.
+   - **Sentence Segmentation:** Uses language-specific sentence segmentation tools to break the text into sentences.
+   - **Upload to S3 Bucket:** The segmented text files are uploaded to an S3 bucket.
+   - **Send Link to Aligner API:** The link to the S3 bucket is sent to the aligner API for alignment.
+
+2. **Aligner API:**
+   - **Alignment Tool:** Uses BertAlign, a sophisticated alignment algorithm based on BERT (Bidirectional Encoder Representations from Transformers), to align the text segments.
+   - **Create Translation Memory (TM):** After alignment, a Translation Memory (TM) is created in a new GitHub repository with the same UID. This TM repository contains two files: one in English (EN) and one in Tibetan (BO).
+
+3. **Translation Memory (TM):**
+   - **Storage:** The aligned text files (EN and BO) are stored in GitHub repositories, organized by their unique UID (e.g., TM0123).
+   - **Usage:** These TMs are used for training machine translation models and other bilingual NLP tasks, improving the quality and accuracy of translations.
+
+## Detailed Process Flow
+
+### Preprocessing Server
+
+1. **UID Retrieval:**
+   - Fetches the unique UID for the book to be processed.
+
+2. **Retrieve Cleaned Source Files:**
+   - Retrieves the cleaned Tibetan (BO) and English (EN) source files from GitHub repositories based on the UID (e.g., BO0123, EN0456).
+
+3. **Sentence Segmentation:**
+   - Uses language-specific tools to break the text into sentences for easier alignment.
+
+4. **Upload to S3 Bucket:**
+   - Uploads the segmented text files to an S3 bucket.
+
+5. **Send Link to Aligner API:**
+   - Provides the link to the uploaded text files to the aligner API for the alignment process.
+
+### Aligner API
+
+1. **Receive Text Links:**
+   - Accepts the links to the Tibetan (BO) and English (EN) text files from the preprocessing server.
+
+2. **BertAlign Process:**
+   - Uses BertAlign to align the text segments accurately.
+
+3. **Create Translation Memory:**
+   - Generates a Translation Memory (TM) with aligned segments in both languages.
+   - Creates a new GitHub repository for each TM, storing the aligned files (EN and BO) under the same unique UID (e.g., TM0123).
+
+4. **Store TM on GitHub:**
+   - Saves the aligned files (EN and BO) in the newly created GitHub repository.
+
+## Key Tools and Technologies
+
+- **Preprocessing Server:** Handles retrieving, segmenting, and uploading of text files.
+- **Sentence Segmentation Tools:** Break down texts into sentences for alignment.
+- **S3 Bucket:** Stores segmented text files before alignment.
+- **Aligner API:** Uses BertAlign for alignment.
+- **BertAlign:** An advanced alignment algorithm leveraging BERT for high-quality text alignment.
+- **GitHub:** Creates and stores the final Translation Memory (TM) files in dedicated repositories identified by unique UIDs (e.g., TM0123).
+
