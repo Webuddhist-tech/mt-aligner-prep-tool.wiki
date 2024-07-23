@@ -34,21 +34,26 @@ This structured approach ensures that the translation model is trained on the mo
 
 ### 1. **Direct Translations:** Focus on books directly translated from English to Tibetan.
 
-### 2. **Translated from Chinese:** Include books translated from Chinese to Tibetan, which also have English versions. Examples include:
+### 2. **Translated from Chinese:** 
+Include books translated from Chinese to Tibetan, which also have English versions. Examples include:
    - *Sleeping Beauty*
    - Novels and fairy tales
    - *100k Nights*
 
-### 3. **Existing Collections:** Utilize existing collections from various publishers and organizations such as:
+### 3. **Existing Collections:**
+ Utilize existing collections from various publishers and organizations such as:
    - Shampala
    - Snow Lion
    - LTWA (Library of Tibetan Works and Archives)
 
-### 4. **Domain Expertise:** Leverage knowledge from domain experts who have insights into translated books and their availability.
+### 4. **Domain Expertise:** 
+Leverage knowledge from domain experts who have insights into translated books and their availability.
 
-### 5. **Cataloging and Filtering:** Books are filtered from publishers' catalogs and manually checked to ensure they are translated from English to Tibetan or vice versa.
+### 5. **Cataloging and Filtering:**
+ Books are filtered from publishers' catalogs and manually checked to ensure they are translated from English to Tibetan or vice versa.
 
-### 6. **Catalog Creation:** Create two separate catalogs for English-to-Tibetan (853 books) and Tibetan-to-English (1609 books) translations.
+### 6. **Catalog Creation:**
+ Create two separate catalogs for English-to-Tibetan (853 books) and Tibetan-to-English (1609 books) translations.
 
 
 ### Finding Books
