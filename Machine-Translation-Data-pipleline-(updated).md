@@ -1,28 +1,28 @@
-## Overview 
+# Overview 
 
 ![MT data pipeline ](https://github.com/user-attachments/assets/094ad2d4-a7ee-4cff-9fb9-dd70e4584e14)
 
 The Machine Translation Data generation process involves several stages to ensure high-quality, aligned data for training models. Here’s an outline of the process:
 
-1. **Selection of Translated Books:**
+###  1. **Selection of Translated Books:**
    - The process begins with selecting books that have already been translated between English and Tibetan.
 
-2. **Pre-Processing:**
+### 2. **Pre-Processing:**
    - A group of annotators pre-processes the selected books. This involves cleaning the text and preparing it for alignment.
 
-3. **Review of Alignment:**
+### 3.  **Review of Alignment:**
    - The pre-processed books are then reviewed to determine if they are properly aligned. This step ensures that the content in both languages matches accurately.
 
-4. **Machine Alignment:**
+### 4. **Machine Alignment:**
    - The books are aligned using an alignment tool. This machine alignment step is crucial for creating parallel texts in both languages.
 
-5. **Post-Correction by Annotators:**
+### 5. **Post-Correction by Annotators:**
    - After machine alignment, a group of annotators post-corrects the aligned English and Tibetan files. This step involves fine-tuning the alignment and correcting any discrepancies.
 
-6. **Final Review:**
+### 6. **Final Review:**
    - The post-corrected files undergo a final review by an expert to ensure the highest quality and accuracy. This data is then designated as gold standard data.
 
-7. **Training the Model:**
+### 7. **Training the Model:**
    - All data, including gold standard and machine-aligned data, is used for training the translation model. This comprehensive dataset helps improve the model’s performance and accuracy.
 
 This structured approach ensures that the translation model is trained on the most accurate and high-quality data, leading to better translation results.
@@ -32,23 +32,23 @@ This structured approach ensures that the translation model is trained on the mo
 
 ## Book Selection Process
 
-1. **Direct Translations:** Focus on books directly translated from English to Tibetan.
+### 1. **Direct Translations:** Focus on books directly translated from English to Tibetan.
 
-2. **Translated from Chinese:** Include books translated from Chinese to Tibetan, which also have English versions. Examples include:
+### 2. **Translated from Chinese:** Include books translated from Chinese to Tibetan, which also have English versions. Examples include:
    - *Sleeping Beauty*
    - Novels and fairy tales
    - *100k Nights*
 
-3. **Existing Collections:** Utilize existing collections from various publishers and organizations such as:
+### 3. **Existing Collections:** Utilize existing collections from various publishers and organizations such as:
    - Shampala
    - Snow Lion
    - LTWA (Library of Tibetan Works and Archives)
 
-4. **Domain Expertise:** Leverage knowledge from domain experts who have insights into translated books and their availability.
+### 4. **Domain Expertise:** Leverage knowledge from domain experts who have insights into translated books and their availability.
 
-5. **Cataloging and Filtering:** Books are filtered from publishers' catalogs and manually checked to ensure they are translated from English to Tibetan or vice versa.
+### 5. **Cataloging and Filtering:** Books are filtered from publishers' catalogs and manually checked to ensure they are translated from English to Tibetan or vice versa.
 
-6. **Catalog Creation:** Create two separate catalogs for English-to-Tibetan (853 books) and Tibetan-to-English (1609 books) translations.
+### 6. **Catalog Creation:** Create two separate catalogs for English-to-Tibetan (853 books) and Tibetan-to-English (1609 books) translations.
 
 
 ### Finding Books
@@ -94,17 +94,17 @@ This structured approach ensures that the translation model is trained on the mo
 An aligner is a tool or system used in natural language processing (NLP) to match or align corresponding segments of text in different languages. Its primary purpose is to create parallel texts, where each segment in one language corresponds accurately to a segment in another language
 ![Untitled-2023-12-28-1406](https://github.com/user-attachments/assets/013d1fae-c78f-418c-a325-43edb62e6129)
 
-1. **Preprocessing Server:**
+### 1. **Preprocessing Server:**
    - **Retrieve Source Files:** The preprocessing server retrieves cleaned Tibetan (BO) and English (EN) source files from GitHub repositories based on a unique identifier (UID) formatted as BO{id} or EN{id}.
    - **Sentence Segmentation:** Uses language-specific sentence segmentation tools to break the text into sentences.
    - **Upload to S3 Bucket:** The segmented text files are uploaded to an S3 bucket.
    - **Send Link to Aligner API:** The link to the S3 bucket is sent to the aligner API for alignment.
 
-2. **Aligner API:**
+### 2. **Aligner API:**
    - **Alignment Tool:** Uses BertAlign, a sophisticated alignment algorithm based on BERT (Bidirectional Encoder Representations from Transformers), to align the text segments.
    - **Create Translation Memory (TM):** After alignment, a Translation Memory (TM) is created in a new GitHub repository with the same UID. This TM repository contains two files: one in English (EN) and one in Tibetan (BO).
 
-3. **Translation Memory (TM):**
+### 3. **Translation Memory (TM):**
    - **Storage:** The aligned text files (EN and BO) are stored in GitHub repositories, organized by their unique UID (e.g., TM0123).
    - **Usage:** These TMs are used for training machine translation models and other bilingual NLP tasks, improving the quality and accuracy of translations.
 
