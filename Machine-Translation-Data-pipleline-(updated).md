@@ -32,7 +32,8 @@ This structured approach ensures that the translation model is trained on the mo
 
 ## Book Selection Process
 
-### 1. **Direct Translations:** Focus on books directly translated from English to Tibetan.
+### 1. **Direct Translations:**
+ Focus on books directly translated from English to Tibetan.
 
 ### 2. **Translated from Chinese:** 
 Include books translated from Chinese to Tibetan, which also have English versions. Examples include:
