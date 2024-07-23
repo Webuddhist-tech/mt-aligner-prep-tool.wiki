@@ -125,7 +125,7 @@ An aligner is a tool or system used in natural language processing (NLP) to matc
    - Retrieves the cleaned Tibetan (BO) and English (EN) source files from GitHub repositories based on the UID (e.g., BO0123, EN0456).
 
 3. **Sentence Segmentation:**
-   - Uses language-specific tools to break the text into sentences for easier alignment.
+   - Uses language-specific tools to break the text into sentences for easier alignment. for Tibetan we use [bo_sent_tokenizer](https://github.com/OpenPecha/bo_sent_tokenizer) and Spacy for English 
 
 4. **Upload to S3 Bucket:**
    - Uploads the segmented text files to an S3 bucket.
